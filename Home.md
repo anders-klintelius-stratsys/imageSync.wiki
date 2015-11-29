@@ -1,0 +1,1 @@
+Sync client that syncs images from multiple directories to 1 image directory. Made this to consolidate different image directories (multiple peoples OneDrive camera folders) to 1 image directory where all images are saved in a monthly folder based on exif data (picture taken date) from the image.
